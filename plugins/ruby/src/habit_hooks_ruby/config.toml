@@ -1,6 +1,8 @@
 language = "ruby"
-files = ["**/*.rb"]
-sensors = ["todo"]
+files = ["**/*.rb", "!**/vendor/**", "!**/vendor/bundle/**"]
+sensors = ["rubocop", "todo"]
+transformers = []
+
 detectors = [
-  { name = "jq", kind = "command", install = "brew install jq" },
+  { name = "rubocop", kind = "command", install = "gem install rubocop" },
 ]

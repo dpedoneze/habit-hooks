@@ -178,6 +178,20 @@ falls back to the bundled `pmd-ruleset.xml` — a project's own ruleset wins
 ([config.md](config.md)). PMD 7's `UnnecessaryImport` is the renamed
 `UnusedImports`.
 
+## Ruby plugin translation
+
+The raw cop names RuboCop emits, and the smell key each maps to.
+
+| Raw key (tool:rule)                       | Smell key             |
+|-------------------------------------------|-----------------------|
+| `rubocop:Metrics/ParameterLists`          | `too-many-parameters` |
+| `rubocop:Metrics/CyclomaticComplexity`    | `high-complexity`     |
+| `rubocop:Metrics/MethodLength`            | `oversized-function`  |
+| `rubocop:Lint/UselessAssignment`          | `unused-variable`     |
+| `rubocop:Lint/SuppressedException`        | `swallowed-exception` |
+| `rubocop:Syntax`                          | `parse-error`         |
+| `line-count:max-module-lines`             | `oversized-file`      |
+
 ## Uncoached smells
 
 A smell with no entry above still renders — through the generic `uncoached.md`

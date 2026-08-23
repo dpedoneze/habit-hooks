@@ -1,0 +1,17 @@
+# Habit-hooks structural smell thresholds. Reached for only when the project
+# names no RuboCop config of its own; a project's own config wins.
+Metrics/ParameterLists:
+  Max: 3
+Metrics/CyclomaticComplexity:
+  Max: 10
+Metrics/MethodLength:
+  Max: 12
+  CountAsOne:
+    - array
+    - hash
+    - heredoc
+    - method_call
+Lint/UselessAssignment:
+  Enabled: true
+Lint/SuppressedException:
+  Enabled: true
