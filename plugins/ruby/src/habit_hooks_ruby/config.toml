@@ -1,0 +1,6 @@
+language = "ruby"
+files = ["**/*.rb"]
+sensors = ["todo"]
+detectors = [
+  { name = "jq", kind = "command", install = "brew install jq" },
+]

@@ -1,0 +1,1 @@
+command = "grep -Hrn 'TODO\|FIXME\|HACK' ${files} | jq -Rn '[inputs | capture(\"(?<file>[^:]+):(?<line>[0-9]+):(?<text>.*)\") | select(.text != null) | { key: .file, details: { file: .file, line: (.line | tonumber), message: (.text | gsub(\"^\\s*#+\\s*\"; \"\")) } }] | { smell: \"warning-comment\", details: {}, issues: . }'
